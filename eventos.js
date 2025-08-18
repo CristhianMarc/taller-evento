@@ -11,6 +11,6 @@ document.addEventListener('DOMContentLoaded',() => {
 
     boton.addEventListener('click', (e) => {
         e.stopPropagation();
-        alert('Hola!')
+        
     });
 });
